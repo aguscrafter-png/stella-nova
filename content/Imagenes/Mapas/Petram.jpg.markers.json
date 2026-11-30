@@ -224,7 +224,8 @@
         "strokeDash": [
           8,
           4
-        ]
+        ],
+        "regionLink": "Ascus"
       }
     },
     {
@@ -325,7 +326,7 @@
     },
     {
       "id": "draw_ntv079",
-      "layerId": "draw_ad9ksn",
+      "layerId": "draw_cqx9xu",
       "kind": "polygon",
       "visible": true,
       "polygon": [
@@ -1617,7 +1618,7 @@
     },
     {
       "id": "draw_afrbkz",
-      "layerId": "draw_cqx9xu",
+      "layerId": "draw_c5twz7",
       "kind": "polygon",
       "visible": true,
       "polygon": [
