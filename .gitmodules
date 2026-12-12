@@ -1,0 +1,3 @@
+﻿[submodule "local-plugins/ttrpg-tools-maps"]
+    path = local-plugins/ttrpg-tools-maps
+    url = https://github.com/aguscrafter-png/obsidian-plugin-ttrpg-tools-maps.git
