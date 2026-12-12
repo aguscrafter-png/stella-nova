@@ -130,7 +130,7 @@ export function collectPluginExports({ pluginsDir, npmPackages = [], verbose = f
         console.log(styleText("yellow", `⚠`), `Skipping ${name}: no dist/index.d.ts found`)
       continue
     }
-    add(name, { ...classify(distIndex), importPath: `./${name}`, registryKey: name })
+    add(name, { ...classify(distIndex), importPath: `./${name}/dist/index.js`, registryKey: name })
   }
 
   for (const pkg of npmPackages) {
