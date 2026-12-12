@@ -45,4 +45,4 @@ Mientras se encuentra en este estado, la habilidad activa de su Arcano evolucion
 |3|3d8|
 |4|4d8|
 
-Este daño no puede reducir los puntos de golpe del usuario por debajo de 0. No puede causar su muerte bajo ninguna circunstancia. Cuando la Supernova termina, el individuo cae inconsciente durante 1d4 horas como consecuencia del agotamiento extremo al que ha sometido su cuerpo. Una vez finalizada la transformación, el individuo regresa a su estado anterior, aunque las consecuencias de haber alcanzado semejante límite pueden resultar devastadoras.
+Este daño no puede reducir los puntos de golpe del usuario por debajo de 1. No puede causar su muerte bajo ninguna circunstancia. Cuando la Supernova termina, el individuo cae inconsciente durante 1d4 horas como consecuencia del agotamiento extremo al que ha sometido su cuerpo. Una vez finalizada la transformación, el individuo regresa a su estado anterior, aunque las consecuencias de haber alcanzado semejante límite pueden resultar devastadoras.
