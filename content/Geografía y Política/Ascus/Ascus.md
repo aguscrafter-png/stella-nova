@@ -1,4 +1,4 @@
-# **Ascus: Los Campos De La Vida.**
+##  Cuatro reinos, pacíficos y nobles, o eso dicen.
 
 En el Centro-Este está Ascus es un continente llano y verde, donde la tierra es tan fértil que parece bendecida por el Sol. Aquí, los campos de trigo se mecen como mares dorados bajo el viento, y los bosques se alzan como guardianes silenciosos de los pueblos que viven entre ellos.
 

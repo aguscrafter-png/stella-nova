@@ -1,0 +1,1 @@
+El océano exterior de Petram, un lugar calmado y vacío, quienes lo navegan dicen que es tranquilo, pero mientras más se alejan de las costas más crece la sensación de incertidumbre, no hay movimiento de olas, ni ruido, apenas se puede pescar y el viento deja de oler a sal para pasar a oler a nada.

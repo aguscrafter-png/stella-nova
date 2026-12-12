@@ -1,3 +1,5 @@
+## Dos imperios, misteriosos y místicos por igual.
+
 Al sur, Creob es un mar de dunas interminables, una tierra donde el sol quema y la arena devora. Los viajeros lo llaman el Desierto que Camina, porque los vientos mueven sus dunas como olas gigantescas, borrando caminos, ciudades y caravanas enteras.
 
 Aun así, la vida se aferra a sus arterias: los Ríos de Creob. Estos cursos de agua serpentean entre las arenas como venas azules, rodeados de oasis fértiles y ciudades que sobreviven gracias al comercio.

@@ -1,0 +1,4 @@
+- Gobierno: Reino militarizado; su reina gobierna como soberana absoluta.  
+- Cultura: Nacionalista, expansionista, pero contenido por los Acuerdos del Impulsum. Es un reino orgulloso que solía abarcar gran parte del mundo en el pasado.
+- Situación política: <span class="mc-obfuscated">La segregación y el racismo está lentamente en ascenso, y aunque la mayoría de la corte dice abiertamente quererlo, la reina se opone.</span>
+- Problema interno:<span class="mc-obfuscated"> Su reina envejece sin herederos claros; si muere, el vacío de poder podría desatar una guerra de sucesión y con ella, romper la paz mundial.</span>

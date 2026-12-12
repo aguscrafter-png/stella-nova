@@ -1,0 +1,4 @@
+- Gobierno: República tecnocrática; el poder está en manos de ingenieros y magos arcano técnicos.  
+- Cultura: Innovadores, experimentales, orgullosos de desafiar lo “sagrado” en nombre del progreso.  
+- Situación política: Codician fragmentos de Estrellas Caídas para alimentar nuevos avances. Esto genera sospechas en todo Petram.  
+- Problema interno: Sus avances tecnológicos chocan con la tradición religiosa de Tarostela, creando sectas radicales que buscan sabotear sus talleres.  

@@ -1,3 +1,5 @@
+## Tres repúblicas, con tensiones entre sí y unidas sólo por necesidad.
+
 Al oeste se alza Etreá, un reino de piedra viva y valles profundos, donde las montañas no solo dominan el horizonte, sino que parecen talladas por manos titánicas. Sus pueblos no luchan contra la geografía: la esculpen, la moldean, la convierten en parte de su identidad.
 
 Los etreános son conocidos como Escultores de Montañas, no solo porque cavan, sino porque transforman cordilleras enteras en fortalezas, ciudades y monumentos que parecen desafiar a la naturaleza y el tiempo. Allí, la arquitectura y la minería son un mismo arte, y la roca responde a sus herramientas como si fuera barro en manos de un alfarero.

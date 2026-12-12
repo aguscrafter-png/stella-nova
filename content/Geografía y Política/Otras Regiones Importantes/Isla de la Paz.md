@@ -1,0 +1,1 @@
+En el corazón del océano Impulsum se encuentra una pequeña isla en la que se toman encuentros entre las distintas potencias mundiales con relativa frecuencia.

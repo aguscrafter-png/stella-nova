@@ -1,0 +1,2 @@
+El océano interior de Petram, una basta planicie azul por la que se puede navegar con relativa tranquilidad, usado por muchos navíos para el comercio o el transporte.
+Los marineros que más se adentran a su interior cuentan de algunas leyendas sobre criaturas extrañas, luces sobrenaturales y sonidos sacados de pesadillas.

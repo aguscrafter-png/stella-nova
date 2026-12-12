@@ -1,0 +1,4 @@
+- Gobierno: República mercantil; gobernada por un consejo de gremios de comercio, minería y transporte.  
+- Cultura: Pragmatismo ante todo. Si hay oro de por medio, hay negociación.  
+- Situación política: <span class="mc-obfuscated">Juegan a dos bandas: financian a Moyac para investigación y a Aztlanec para control político.</span>
+- Problema interno: <span class="mc-obfuscated">Corrupción, con facciones mafiosas infiltradas en el gobierno.</span>

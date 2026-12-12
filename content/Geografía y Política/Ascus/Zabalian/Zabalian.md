@@ -1,0 +1,1 @@
+**Al este de Ascus se encuentra la Isla del Cerezo, llamada así por sus árboles hermosos, está habitada por una cultura de guerreros con fuertes tradiciones y convicciones, como las de ningún otro lado. Son una región pacífica en estos tiempos y se dedican principalmente a la agricultura y exportación de sus artesanías.**

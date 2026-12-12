@@ -68,7 +68,7 @@ Mucha del arte y mecánicas usada para este mundo que amo no es mía y me gustar
 
 ##  ✦ Archivo del conocimiento
 
-Este registro se encuentra en constante expansión. Nuevos descubrimientos, relatos y documentos se incorporarán a medida que el conocimiento sobre Petram crezca.
+Este registro se encuentra en constante expansión. Nuevos descubrimientos, relatos y documentos se incorporarán a medida que el conocimiento sobre Petram crezca. Parte de la información son hechos, los cuales sus personajes podrían haber comprobado por cuenta propia y otra parte son creencias y rumores los cuales sus personajes escucharon o leyeron pero no pueden comprobarlos (por el momento).
 
 *No todo lo que está escrito es verdad. No todo lo que se perdió ha sido olvidado.*
 
