@@ -1,10 +1,12 @@
-*Constelación del Trono Escarlata*
+*Constelación del Trono Escarlata* *Constelación del Trono Escarlata*
 
 **Quid:** Nacido para liderar y establecer orden. Inspira respeto natural.  
 
-**Efecto mecánico:** Competencia Persuasión. Puedes usar tu turno entero para dar ventaja en tiradas de ataque a un aliado una vez por turno (una vez por aliado en una pelea).  
+**Efecto pasivo:** Competencia Persuasión. Los aliados a 10 pies de ti tienen un bonificador de +(Bonificador de competencia) a las tiradas de salvación.
 
-**Manifestación especial:** Mando Imponente - Obligas a todos los enemigos a 15 pies a hacer una tirada de salvación de sabiduría o quedar aturdidos por 1 turno 1/DL.
+**Manifestación especial:** _Mando Imponente_ - Usando tu acción adicional, puedes hacer que una criatura deba superar una salvación de sabiduría DC(8+Competencia+Sab) si la falla, quedara asustada de ti hasta el comienzo de tu próximo turno.
+
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/El Emperador.jpg]]
+![[Imagenes/Tarots/El Emperador.jpg|1246x1945]]

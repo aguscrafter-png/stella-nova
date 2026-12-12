@@ -2,9 +2,11 @@
 
 **Quid:** Canalizador nato, mente creativa, transforma la realidad.  
 
-**Efecto mecánico:** Competencia Arcana. Gana dos trucos extra de cualquier lista al crear el personaje, puedes elegir cualquier característica como Habilidad de lanzamiento de conjuro al momento de escoger estos trucos.
+**Efecto pasivo:** Competencia Arcana. Tienes ventaja en las pruebas de Inteligencia (Arcana) relacionadas con comprender, identificar o analizar fenómenos sobrenaturales y mágicos.
 
-**Manifestación especial:** Manipular lo Imposible - por lo que queda del día tienes un conjuro de nivel 1 de cualquier lista gratis, la Habilidad de lanzamiento de conjuro es la que elegiste para los trucos. 1/DL
+**Manifestación especial:** _Manipular lo Imposible_ - Usando tu acción adicional, tocas un objeto no mágico que puedas sostener y alteras temporalmente su composición y forma. Puedes convertirlo en otro objeto mundano de tamaño y masa similares. La transformación dura 1 minutos o hasta que dejes de tocarlo.
+
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/El Mago.jpg]]
+![[Imagenes/Tarots/El Mago.jpg|1246x1944]]

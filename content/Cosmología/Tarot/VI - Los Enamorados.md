@@ -2,9 +2,11 @@
 
 **Quid:** Alma dual, busca conexiones profundas. Tiende a influir y verse influido emocionalmente.  
 
-**Efecto mecánico:** Competencia Sigilo. Ayudar o inspirar a aliados no consume acción. Puedes elegir a un "vínculo especial" para compartir inspiración.  
+**Efecto pasivo:** Competencia Sigilo. Ayudar aliados no consume acción.  
 
-**Manifestación especial:** _Lazo Inquebrantable_ - Puedes tomar la mitad del daño que reciba tu vínculo especial en un ataque 1/DL.
+**Manifestación especial:** _Lazo Inquebrantable_ - Usando tu reacción, puedes tomar la mitad del daño que reciba un aliado en un ataque redondeando para abajo.
+
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/Los Enamorados.jpg]]
+![[Imagenes/Tarots/Los Enamorados.jpg|1246x1945]]

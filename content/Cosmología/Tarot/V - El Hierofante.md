@@ -2,9 +2,11 @@
 
 **Quid:** Voz de la tradición y el conocimiento espiritual. Tienes un aura de guía ancestral.  
 
-**Efecto mecánico:** Competencia Religión. Puedes lanzar _Guía_ sin concentración.
+**Efecto pasivo:** Competencia Religión. Tienes ventaja en las pruebas de Sabiduría (Perspicacia) para detectar mentiras deliberadas, contradicciones o intentos de manipulación.
 
-**Manifestación especial:** _Invocación Sagrada_ - Si estas tocando a alguien puedes obligarlo a decir la verdad a una sola pregunta 1/DL.
+**Manifestación especial:** _Invocación Sagrada_ - Usando tu acción adicional, mientras tocas a una criatura, puedes formularle una pregunta. Debe realizar una salvación de Sabiduría DC(8+Competencia+Car). Si falla, debe contestar y no puede mentir deliberadamente en su respuesta durante esa interacción.
+
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/El Hierofante.jpg]]
+![[Imagenes/Tarots/El Hierofante.jpg|1246x1946]]

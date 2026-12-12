@@ -1,10 +1,12 @@
-*Constelación de la Transición Silenciosa*
+*Constelación de las Cadenas Rientes*
 
-**Quid:** Portador del cambio inevitable. Ve belleza en los finales.  
+**Quid:** Seductor del poder, instintivo, desinhibido. Inspira deseo o temor.
 
-**Efecto mecánico:** Competencia en engaño. Cuando una criatura muere cerca 10 pies, recuperas 1d4 PV.
+**Efecto pasivo:** Competencia en intimidación. Puedes revelar el Arcano de otros tocándolos, si es que poseen uno.
 
-**Manifestación especial:** _Renacimiento Oscuro_ - Vuelves a levantarte con 1 PV al caer a 0 atemorizado de lo que sea que te incapacito 1/DL.
+**Manifestación especial:** _Dominio Tentador_ - Usando tu acción adicional, puedes forzar a una criatura a 5 pies a hacer una tirada de salvación de sabiduría DC(8+Competencia+Car) si no la supera atacara a su aliado más cercano hasta el comienzo de tu próximo turno.
+
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/Muerte.jpg]]
+![[Imagenes/Tarots/Muerte.jpg|1246x1944]]

@@ -2,14 +2,11 @@
 
 **Quid:** Atrae secretos y susurros del más allá. Sueños proféticos, intuición.  
 
-**Efecto mecánico:** Competencia Intuición. Al dormir hay una posibilidad de recibir un Augurio recibe visión simbólica dependiendo de la constelación actual. Puedes comunicar un mensaje de 10 palabras con otro individuo al que veas hasta 30 pies.
+**Efecto pasivo:** Competencia Intuición. Al dormir eres consiente de tu entorno y puedes realizar tiradas de percepción de manera normal.
 
-**Manifestación especial:** Revelación Silenciosa - Puede lanzar Detectar Magia gratis con los siguientes efectos adicionales: 1/DL.
+**Manifestación especial:** _Revelación Silenciosa_ - Usando tu reacción, tu y todas las criaturas de tu elección a menos de 30 pies tiene 15 pies mas de movimiento hasta el comienzo de tu siguiente turno.
 
-- Ignoras restricciones de barreras
-    
-- Las criaturas de tu elección pueden percibir las fuentes de magia, pero no así la escuela.
-    
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/La Sacerdotisa.jpg]]
+![[Imagenes/Tarots/La Sacerdotisa.jpg|1246x1945]]

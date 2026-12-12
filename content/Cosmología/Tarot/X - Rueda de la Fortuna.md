@@ -2,9 +2,11 @@
 
 **Quid:** Cambios constantes, suerte volátil. Atraes coincidencias poderosas.  
 
-**Efecto mecánico:** Competencia en historia. Puedes repetir una tirada fallida con desventaja (si la fallas con un critico ocurrirá una explosión de magia salvaje). 
+**Efecto pasivo:** Competencia en historia. Cuando obtienes tu primer 1 natural del día en una prueba de d20, puedes volver a tirar el dado, debes utilizar el nuevo resultado.
 
-**Manifestación especial:** _Giro del Destino_ - Puedes hacer que un aliado repita una tirada con desventaja (si la fallas con un critico ocurrirá una explosión de magia salvaje) 1/DL.
+**Manifestación especial:** _Giro del Destino_ - Usando tu reacción, puedes hacer que vos o un aliado a menos de 30 pies repitan una tirada fallida, deben utilizar el nuevo resultado.
+
+**Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
 ---
-![[Imagenes/Tarots/Rueda De La Fortuna.jpg]]
+![[Imagenes/Tarots/Rueda De La Fortuna.jpg|1246x1947]]
