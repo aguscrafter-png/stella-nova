@@ -5,8 +5,8 @@
 *Cada personaje elige (o se le asigna) una constelación según su fecha y lugar de nacimiento. Estas constelaciones, basadas en los Arcanos Mayores del Tarot, otorgan efectos narrativos y mecánicos que influyen en la historia y las aventuras.*
 
 ***Quid: La esencia de la constelación y su dominio.***
-***Efecto mecánico: Un efecto Pasivo que siempre esta activo en el personaje***
-***Manifestación especial: Un efecto activo que gasta una acción y que se recupera luego de un descanso largo.***
+***Efecto Pasivo: Un efecto Pasivo que siempre esta activo en el personaje.***
+***Manifestación especial: Un efecto activo que gasta una acción o acción adicional o reacción y que se recuperan todas sus cargas luego de un descanso largo.***
 ***Supernova: <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>***
 
 
@@ -18,7 +18,7 @@
 
 **Quid:** Desafiante del destino, alma libre. Toma decisiones impulsivas que resultan en eventos inusuales.  
 
-**Efecto mecánico:** Competencia Juego de manos. Tu velocidad de nado y de escalada es igual a tu velocidad a pie.
+**Efecto pasivo:** Competencia Juego de manos. Tu velocidad de nado y de escalada es igual a tu velocidad a pie.
 
 **Manifestación especial:** _Paso en el Vacío_ - Usando tu acción, te mueves hasta 30 pies en línea recta ignorando terreno, peligros, estructuras o criaturas. Este desplazamiento puede ser interrumpido tantas veces como se quiera en el medio, pero siempre se deben completar los 30 pies.
 
@@ -32,7 +32,7 @@
 
 **Quid:** Canalizador nato, mente creativa, transforma la realidad.  
 
-**Efecto mecánico:** Competencia Arcana. Tienes ventaja en las pruebas de Inteligencia (Arcana) relacionadas con comprender, identificar o analizar fenómenos sobrenaturales y mágicos.
+**Efecto pasivo:** Competencia Arcana. Tienes ventaja en las pruebas de Inteligencia (Arcana) relacionadas con comprender, identificar o analizar fenómenos sobrenaturales y mágicos.
 
 **Manifestación especial:** _Manipular lo Imposible_ - Usando tu acción adicional, tocas un objeto no mágico que puedas sostener y alteras temporalmente su composición y forma. Puedes convertirlo en otro objeto mundano de tamaño y masa similares. La transformación dura 1 minutos o hasta que dejes de tocarlo.
 
@@ -46,7 +46,7 @@
 
 **Quid:** Atrae secretos y susurros del más allá. Sueños proféticos, intuición.  
 
-**Efecto mecánico:** Competencia Intuición. Al dormir eres consiente de tu entorno y puedes realizar tiradas de percepción de manera normal.
+**Efecto pasivo:** Competencia Intuición. Al dormir eres consiente de tu entorno y puedes realizar tiradas de percepción de manera normal.
 
 **Manifestación especial:** _Revelación Silenciosa_ - Usando tu reacción, tu y todas las criaturas de tu elección a menos de 30 pies tiene 15 pies mas de movimiento hasta el comienzo de tu siguiente turno.
 
@@ -61,7 +61,7 @@
 
 **Quid:** Fuente de vida y creatividad. Inspira fertilidad, crecimiento y protección.
 
-**Efecto mecánico:** Competencia Naturaleza. Cuando alguien recibe una curación cerca tuyo puedes gastar tantos dados de golpes como tu bonificador de competencia para curarte.
+**Efecto pasivo:** Competencia Naturaleza. Cuando alguien recibe una curación cerca tuyo puedes gastar tantos dados de golpes como tu bonificador de competencia para curarte.
 
 **Manifestación especial:** _Bendición Abundante_ - Usando tu acción, todos los aliados a 10 pies exceptuándote recuperan (Bonificador de competencia)d4 PV.
 
@@ -76,7 +76,7 @@
 
 **Quid:** Nacido para liderar y establecer orden. Inspira respeto natural.  
 
-**Efecto mecánico:** Competencia Persuasión. Los aliados a 10 pies de ti tienen un bonificador de +(Bonificador de competencia) a las tiradas de salvación.
+**Efecto pasivo:** Competencia Persuasión. Los aliados a 10 pies de ti tienen un bonificador de +(Bonificador de competencia) a las tiradas de salvación.
 
 **Manifestación especial:** _Mando Imponente_ - Usando tu acción adicional, puedes hacer que una criatura deba superar una salvación de sabiduría DC(8+Competencia+Sab) si la falla, quedara asustada de ti hasta el comienzo de tu próximo turno.
 
@@ -90,7 +90,7 @@
 
 **Quid:** Voz de la tradición y el conocimiento espiritual. Tienes un aura de guía ancestral.  
 
-**Efecto mecánico:** Competencia Religión. Tienes ventaja en las pruebas de Sabiduría (Perspicacia) para detectar mentiras deliberadas, contradicciones o intentos de manipulación.
+**Efecto pasivo:** Competencia Religión. Tienes ventaja en las pruebas de Sabiduría (Perspicacia) para detectar mentiras deliberadas, contradicciones o intentos de manipulación.
 
 **Manifestación especial:** _Invocación Sagrada_ - Usando tu acción adicional, mientras tocas a una criatura, puedes formularle una pregunta. Debe realizar una salvación de Sabiduría DC(8+Competencia+Car). Si falla, debe contestar y no puede mentir deliberadamente en su respuesta durante esa interacción.
 
@@ -105,7 +105,7 @@
 
 **Quid:** Alma dual, busca conexiones profundas. Tiende a influir y verse influido emocionalmente.  
 
-**Efecto mecánico:** Competencia Sigilo. Ayudar aliados no consume acción.  
+**Efecto pasivo:** Competencia Sigilo. Ayudar aliados no consume acción.  
 
 **Manifestación especial:** _Lazo Inquebrantable_ - Usando tu reacción, puedes tomar la mitad del daño que reciba un aliado en un ataque redondeando para abajo.
 
@@ -119,7 +119,7 @@
 
 **Quid:** Determinación y movimiento constante. Nada detiene su marcha.  
 
-**Efecto mecánico:** Competencia Acrobacia. Ignora terreno difícil.  
+**Efecto pasivo:** Competencia Acrobacia. Ignora terreno difícil.  
 
 **Manifestación especial:** _Impulso Incontenible_ - Usando tu acción adicional, dobla tu velocidad durante un turno y no provocas ataques de oportunidad.
 
@@ -133,7 +133,7 @@
 
 **Quid:** Fortaleza interna, dominio de las emociones. Inspira calma y control.
 
-**Efecto mecánico:** Competencia Trato con animales. Ganas ventaja en pruebas para calmar o controlar criaturas.
+**Efecto pasivo:** Competencia Trato con animales. Ganas ventaja en pruebas para calmar o controlar criaturas.
 
 **Manifestación especial:** _Valentía Serena_ - Usando tu reacción, puedes resistir una de las siguientes condiciones: Cegado, Encantado, Sordo, Asustado, Paralizado, Petrificado, Envenenado.
 
@@ -147,7 +147,7 @@
 
 **Quid:** Solitario sabio, guía oculto. Prefiere la introspección al ruido del mundo.  
 
-**Efecto mecánico:** Competencia en supervivencia. No te puedes perder en terrenos que conozcas por mas de un año (como un bosque o una montaña).
+**Efecto pasivo:** Competencia en supervivencia. No te puedes perder en terrenos que conozcas por mas de un año (como un bosque o una montaña).
 
 **Manifestación especial:** _Proeza del Camino_ - Usando tu acción adicional, puedes volver añadir tu bonificador de competencia a una habilidad en la que seas competente.
 
@@ -161,7 +161,7 @@
 
 **Quid:** Cambios constantes, suerte volátil. Atraes coincidencias poderosas.  
 
-**Efecto mecánico:** Competencia en historia. Cuando obtienes tu primer 1 natural del día en una prueba de d20, puedes volver a tirar el dado, debes utilizar el nuevo resultado.
+**Efecto pasivo:** Competencia en historia. Cuando obtienes tu primer 1 natural del día en una prueba de d20, puedes volver a tirar el dado, debes utilizar el nuevo resultado.
 
 **Manifestación especial:** _Giro del Destino_ - Usando tu reacción, puedes hacer que vos o un aliado a menos de 30 pies repitan una tirada fallida, deben utilizar el nuevo resultado.
 
@@ -175,7 +175,7 @@
 
 **Quid:** Busca la verdad, juzga con firmeza. Tiene un fuerte sentido de lo correcto.  
 
-**Efecto mecánico:** Competencia en investigación. Conoces el alineamiento de las criaturas a las que toques.
+**Efecto pasivo:** Competencia en investigación. Conoces el alineamiento de las criaturas a las que toques.
 
 **Manifestación especial:** _Juicio Imparcial_ - Usando tu reacción, fuerza a una criatura que veas hasta 30 pies a repetir una tirada exitosa, debe quedarse con el nuevo resultado. 
 
@@ -189,7 +189,7 @@
 
 **Quid:** Ve el mundo desde perspectivas inusuales. Gran capacidad de sacrificio.
 
-**Efecto mecánico:** Competencia en percepción. Tienes una reacción adicional. Para resistir condiciones tienes un bonificador de +(bonificador de competencia).
+**Efecto pasivo:** Competencia en percepción. Tienes una reacción adicional. Para resistir condiciones tienes un bonificador de +(bonificador de competencia).
 
 **Manifestación especial:** _Sacrificio Iluminado_ - Usando tu reacción, puedes pasar el daño que recibe una criatura que veas a menos de 10 pies a otra que también veas a menos de 10 pies, incluyéndote.
 
@@ -203,7 +203,7 @@
 
 **Quid:** Portador del cambio inevitable. Ve belleza en los finales.  
 
-**Efecto mecánico:** Competencia en engaño. Cuando una criatura muere a menos de 10 pies, recuperas 1d4 PV.
+**Efecto pasivo:** Competencia en engaño. Cuando una criatura muere a menos de 10 pies, recuperas 1d4 PV.
 
 **Manifestación especial:** _Renacimiento Oscuro_ - Usando tu reacción, vuelves a levantarte con 1 PV al caer a 0 PV.
 
@@ -217,7 +217,7 @@
 
 **Quid:** Equilibrado, calmado, pacificador. Une extremos.  
 
-**Efecto mecánico:** Competencia en medicina. Cuando una criatura aliada a 30 pies recupera puntos de vida, puedes gastar un dado de golpe para sumar a su resultado en la curación.
+**Efecto pasivo:** Competencia en medicina. Cuando una criatura aliada a 30 pies recupera puntos de vida, puedes gastar un dado de golpe para sumar a su resultado en la curación.
 
 **Manifestación especial:** _Armonía Total_ - Usando tu acción adicional, Puedes anular el efecto de un estado alterado (Envenenado, Paralizado, Asustado y Petrificado) en ti o un aliado.
 
@@ -231,7 +231,7 @@
 
 **Quid:** Seductor del poder, instintivo, desinhibido. Inspira deseo o temor.
 
-**Efecto mecánico:** Competencia en intimidación. Puedes revelar el Arcano de otros tocándolos, si es que poseen uno.
+**Efecto pasivo:** Competencia en intimidación. Puedes revelar el Arcano de otros tocándolos, si es que poseen uno.
 
 **Manifestación especial:** _Dominio Tentador_ - Usando tu acción adicional, puedes forzar a una criatura a 5 pies a hacer una tirada de salvación de sabiduría DC(8+Competencia+Car) si no la supera atacara a su aliado más cercano hasta el comienzo de tu próximo turno.
 
@@ -245,7 +245,7 @@
 
 **Quid:** Agente del caos, rompe estructuras. Todo lo que toca, cambia.
 
-**Efecto mecánico:** Competencia en atletismo. Tus ataques contra objetos y estructuras no mágicas tienen ventaja e infligen daño adicional igual a tu bonificador de competencia.
+**Efecto pasivo:** Competencia en atletismo. Tus ataques contra objetos y estructuras no mágicas tienen ventaja e infligen daño adicional igual a tu bonificador de competencia.
 
 **Manifestación especial:** _Destrucción Repentina_ - Usando tu acción adicional, tu siguiente ataque ignora resistencias y las invulnerabilidades cuentan como mitad de daño.
 
@@ -259,7 +259,7 @@
 
 **Quid:** Portador de esperanza, inspira tranquilidad y confianza.
 
-**Efecto mecánico:** Constitución +1 o Carisma +1. Tienes competencia en una tirada de salvación adicional.
+**Efecto pasivo:** Constitución +1 o Carisma +1. Tienes competencia en una tirada de salvación adicional.
 
 **Manifestación especial:** _Luz Interior_ - Usando tu acción, puedes curar (Bonificador de competencia)d6 PV a un aliado que haya fallado una tirada de salvación en el ultimo minuto a menos de 15 pies de ti.
 
@@ -273,7 +273,7 @@
 
 **Quid:** Misterioso, cambiante. Intuición aguda, sueños vívidos.  
 
-**Efecto mecánico:** Destreza +1 o Inteligencia +1. Tienes ventaja en las pruebas de Sabiduría (Percepción) realizadas en luz tenue o oscuridad.
+**Efecto pasivo:** Destreza +1 o Inteligencia +1. Tienes ventaja en las pruebas de Sabiduría (Percepción) realizadas en luz tenue o oscuridad.
 
 **Manifestación especial:** _Sombra Cambiante_ - Usando tu acción adicional, te envuelves en sombras hasta el final de tu siguiente turno. Mientras estés en luz tenue u oscuridad, tu silueta se vuelve difícil de distinguir, tienes ventaja en pruebas de Destreza (Sigilo) y las criaturas tienen desventaja en las pruebas de Sabiduría (Percepción) para localizarte.
 
@@ -287,7 +287,7 @@
 
 **Quid:** Energía pura, alegría vital, llama inextinguible.  
 
-**Efecto mecánico:** Fuerza +1 o Saber +1. Tu primer ataque luego de un descanso largo o corto cuenta como daño de fuego o radiante.  
+**Efecto pasivo:** Fuerza +1 o Saber +1. Tu primer ataque luego de un descanso largo o corto cuenta como daño de fuego o radiante.  
 
 **Manifestación especial:** _Resplandor Solar_ - Usando tu acción adicional, puedes emitir un resplandor que ciega a todas las criaturas a menos de 15 pies que no pasen una salvación de destreza DC(8+Competencia+Sab) hasta el comienzo de tu próximo turno.
 
@@ -301,7 +301,7 @@
 
 **Quid:** Conecta con los espíritus y el más allá. Vocación de redención.  
 
-**Efecto mecánico:** Competencia Interpretación. Tienes ventaja en las pruebas de Inteligencia (Investigación) y Sabiduría (Medicina) para descubrir las circunstancias de una muerte, identificar sus causas o reconstruir lo sucedido.
+**Efecto pasivo:** Competencia Interpretación. Tienes ventaja en las pruebas de Inteligencia (Investigación) y Sabiduría (Medicina) para descubrir las circunstancias de una muerte, identificar sus causas o reconstruir lo sucedido.
 
 **Manifestación especial:** _Llamado del Más Allá_ - Usando tu reacción, un aliado caído a menos de 60 pies puede hacer una salvación de muerte con ventaja. 
 
