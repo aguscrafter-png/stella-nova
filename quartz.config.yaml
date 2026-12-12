@@ -266,7 +266,7 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
-  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+  - source: "./local-plugins/ttrpg-tools-maps"
     enabled: true
     options:
       blockLanguage: zoommap
