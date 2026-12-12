@@ -13,49 +13,63 @@ Esta enciclopedia reúne todo lo que se conoce sobre este mundo. Algunas página
 
 ## ✦ El mundo
 
-### Cosmología
+### [[Cosmología]]
 
 El origen de todo, la creación de Stella Prima, las constelaciones y la amenaza del Vacío.
 
-- [[Cosmología]]
 - [[Stella Prima]]
 - [[El Vacío]]
-- [[Tarot|Tarot]]
+- [[Tarot]]
 
-### Atlas de Petram
+### [[Geografía y Política]]
 
 Un recorrido por los territorios, reinos, ciudades y regiones conocidas.
 
-- [[Atlas de Petram]]
-- [[Reinos y territorios]]
+- [[Ascus]]
+- [[Creob]]
+- [[Etreá]]
+- [[Faba]]
 
-### Historia
+### [[Historia]]
 
 Los acontecimientos que marcaron el mundo, desde sus orígenes hasta la actualidad.
 
-- [[Historia de Petram]]
-- [[Cronología]]
+- [[Line temporal]]
 
 ---
 
 ## ✦ Sus habitantes
 
-### Personajes
+### [[Personajes]]
 
 Personajes históricos, figuras importantes y habitantes que dejaron su huella en Petram.
 
-- [[Personajes]]
+- [[PCs]]
+- [[NPCs]]
 
-### Facciones y organizaciones
+### [[Facciones y organizaciones]]
 
 Órdenes, instituciones, grupos de poder y organizaciones que influyen en el destino del mundo.
 
-- [[Facciones y organizaciones]]
+- [[Facciones y Organizaciones]]
 
 ---
 
-## ✦ Archivo del conocimiento
+## ✦ Homebrew y Creditos
+
+Mucha del arte y mecánicas usada para este mundo que amo no es mía y me gustaría llevar un archivo de todas las cosas que uso y para que ustedes también puedan accederlas :)
+
+### [[Homebrew]]
+- [[Arcana Estelar]]
+- [[Heridas]]
+- [[Créditos Arte]]
+
+---
+
+##  ✦ Archivo del conocimiento
 
 Este registro se encuentra en constante expansión. Nuevos descubrimientos, relatos y documentos se incorporarán a medida que el conocimiento sobre Petram crezca.
 
 *No todo lo que está escrito es verdad. No todo lo que se perdió ha sido olvidado.*
+
+<span style="color:rgb(255, 255, 255)">Non est ad astra mollis e terris via…</span> 
