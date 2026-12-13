@@ -44,11 +44,11 @@
 
 *Constelación del Velo Plateado*
 
-**Quid:** Atrae secretos y susurros del más allá. Sueños proféticos, intuición.  
+**Quid:** Atrae secretos y susurros en el viento. Sueños brillantes, intuición.  
 
 **Efecto pasivo:** Competencia Intuición. Al dormir eres consiente de tu entorno y puedes realizar tiradas de percepción de manera normal.
 
-**Manifestación especial:** _Revelación Silenciosa_ - Usando tu reacción, tu y todas las criaturas de tu elección a menos de 30 pies tiene 15 pies mas de movimiento hasta el comienzo de tu siguiente turno.
+**Manifestación especial:** _Celeridad Mística_ - Usando tu reacción, tu y todas las criaturas de tu elección a menos de 30 pies tiene 15 pies mas de movimiento hasta el comienzo de tu siguiente turno.
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
@@ -78,7 +78,7 @@
 
 **Efecto pasivo:** Competencia Persuasión. Los aliados a 10 pies de ti tienen un bonificador de +(Bonificador de competencia) a las tiradas de salvación.
 
-**Manifestación especial:** _Mando Imponente_ - Usando tu acción adicional, puedes hacer que una criatura deba superar una salvación de sabiduría DC(8+Competencia+Sab) si la falla, quedara asustada de ti hasta el comienzo de tu próximo turno.
+**Manifestación especial:** _Mando Imponente_ - Usando tu acción adicional, puedes forzar a una criatura a 5 pies a hacer una tirada de salvación de sabiduría DC(8+Competencia+Car) si no la supera atacara a su aliado más cercano hasta el comienzo de tu próximo turno.
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
@@ -92,7 +92,7 @@
 
 **Efecto pasivo:** Competencia Religión. Tienes ventaja en las pruebas de Sabiduría (Perspicacia) para detectar mentiras deliberadas, contradicciones o intentos de manipulación.
 
-**Manifestación especial:** _Invocación Sagrada_ - Usando tu acción adicional, mientras tocas a una criatura, puedes formularle una pregunta. Debe realizar una salvación de Sabiduría DC(8+Competencia+Car). Si falla, debe contestar y no puede mentir deliberadamente en su respuesta durante esa interacción.
+**Manifestación especial:** _Realidad Sagrada_ - Usando tu acción adicional, mientras tocas a una criatura, puedes formularle una pregunta. Debe realizar una salvación de Sabiduría DC(8+Competencia+Car). Si falla, debe contestar y no puede mentir deliberadamente en su respuesta durante esa interacción.
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
@@ -149,7 +149,7 @@
 
 **Efecto pasivo:** Competencia en supervivencia. No te puedes perder en terrenos mientras puedas ver el cielo nocturno (como un bosque o una montaña).
 
-**Manifestación especial:** _Proeza del Camino_ - Usando tu acción adicional, puedes volver añadir tu bonificador de competencia a una habilidad en la que seas competente.
+**Manifestación especial:** _Proeza Habilidosa_ - Usando tu acción adicional, puedes volver añadir tu bonificador de competencia a una habilidad en la que seas competente.
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
@@ -233,7 +233,7 @@
 
 **Efecto pasivo:** Competencia en intimidación. Puedes revelar el Arcano de otros tocándolos, si es que poseen uno.
 
-**Manifestación especial:** _Dominio Tentador_ - Usando tu acción adicional, puedes forzar a una criatura a 5 pies a hacer una tirada de salvación de sabiduría DC(8+Competencia+Car) si no la supera atacara a su aliado más cercano hasta el comienzo de tu próximo turno.
+**Manifestación especial:** _Dominio Terrorífico_ - Usando tu acción adicional, puedes hacer que una criatura deba superar una salvación de sabiduría DC(8+Competencia+Sab) si la falla, quedara asustada de ti hasta el comienzo de tu próximo turno. 
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
@@ -271,7 +271,7 @@
 
 *Constelación del Reflejo Profundo*
 
-**Quid:** Misterioso, cambiante. Intuición aguda, sueños vívidos.  
+**Quid:** Misterioso, cambiante. Intuición aguda, sueños oscuros.  
 
 **Efecto pasivo:** Destreza +1 o Inteligencia +1. Tienes ventaja en las pruebas de Sabiduría (Percepción) realizadas en luz tenue o oscuridad.
 

@@ -25,12 +25,12 @@ A medida que un individuo desarrolla su vínculo con su Arcano, aprende a canali
 
 Cada nivel representa una alteración distinta de tu naturaleza. Los efectos de los diferentes niveles son acumulativos, aunque cada uno de los cuatro efectos solo puede obtenerse una vez. No puedes acumular dos veces el mismo efecto.
 
-|1d4|Aspecto|Efecto|
-|---|---|---|
-|1|**Sangre**|Tu cuerpo pierde su capacidad natural de recuperación. No puedes recuperar puntos de golpe mediante medios mundanos y cualquier efecto mágico que restaure tus puntos de golpe recupera solamente la mitad de su cantidad habitual.|
-|2|**Masa**|Tu cuerpo se vuelve inestable y pierde su resistencia física. Tienes desventaja en las tiradas de salvación de Constitución, Fuerza y Destreza.|
-|3|**Diseño**|Tu percepción de la realidad comienza a distorsionarse. Tienes desventaja en las tiradas de salvación de Sabiduría, Inteligencia y Carisma.|
-|4|**Alma**|La energía de tu Arcano consume parte de tu esencia. Tu puntuación en la característica más alta se reduce en 2 puntos. Si varias características comparten la puntuación más alta, puedes elegir cuál se ve afectada. Además, obtienes un nivel de cansancio permanente. Este nivel de cansancio desaparece cuando limpias tu Exaltación Estelar.|
+| 1d4 | Aspecto    | Efecto                                                                                                                                                                                                                                                                                                                                             |
+| --- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | **Sangre** | Tu cuerpo pierde su capacidad natural de recuperación. No puedes recuperar puntos de golpe mediante medios mundanos y cualquier efecto mágico que restaure tus puntos de golpe recupera solamente la mitad de su cantidad habitual.                                                                                                                |
+| 2   | **Masa**   | Tu cuerpo se vuelve inestable y pierde su resistencia física. Tienes desventaja en las tiradas de salvación de Constitución, Fuerza y Destreza.                                                                                                                                                                                                    |
+| 3   | **Diseño** | Tu percepción de la realidad comienza a distorsionarse. Tienes desventaja en las tiradas de salvación de Sabiduría, Inteligencia y Carisma.                                                                                                                                                                                                        |
+| 4   | **Alma**   | La energía de tu Arcano consume parte de tu esencia. Tu puntuación en la característica más alta se reduce en 2 puntos. Si varias características comparten la puntuación más alta, puedes elegir cuál se ve afectada. Además, obtienes un nivel de cansancio permanente. Este nivel de cansancio desaparece cuando limpias tu Exaltación Estelar. |
 
 ## Supernova
 
