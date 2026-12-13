@@ -121,7 +121,7 @@
 
 **Efecto pasivo:** Competencia Acrobacia. Ignora terreno difícil.  
 
-**Manifestación especial:** _Impulso Incontenible_ - Usando tu acción adicional, dobla tu velocidad durante un turno y no provocas ataques de oportunidad.
+**Manifestación especial:** _Impulso Incontenible_ - Usando tu acción adicional, dobla tu velocidad durante un turno y no provocas ataques de oportunidad. Cualquier criatura a la que pases a menos de 5 pies debe hacer una salvación de Fuerza DC(8+Competencia+Fue) o caer prone.
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 
@@ -147,7 +147,7 @@
 
 **Quid:** Solitario sabio, guía oculto. Prefiere la introspección al ruido del mundo.  
 
-**Efecto pasivo:** Competencia en supervivencia. No te puedes perder en terrenos que conozcas por mas de un año (como un bosque o una montaña).
+**Efecto pasivo:** Competencia en supervivencia. No te puedes perder en terrenos mientras puedas ver el cielo nocturno (como un bosque o una montaña).
 
 **Manifestación especial:** _Proeza del Camino_ - Usando tu acción adicional, puedes volver añadir tu bonificador de competencia a una habilidad en la que seas competente.
 
@@ -189,7 +189,7 @@
 
 **Quid:** Ve el mundo desde perspectivas inusuales. Gran capacidad de sacrificio.
 
-**Efecto pasivo:** Competencia en percepción. Tienes una reacción adicional. Para resistir condiciones tienes un bonificador de +(bonificador de competencia).
+**Efecto pasivo:** Competencia en percepción. Tienes una reacción adicional.
 
 **Manifestación especial:** _Sacrificio Iluminado_ - Usando tu reacción, puedes pasar el daño que recibe una criatura que veas a menos de 10 pies a otra que también veas a menos de 10 pies, incluyéndote.
 
@@ -261,7 +261,7 @@
 
 **Efecto pasivo:** Constitución +1 o Carisma +1. Tienes competencia en una tirada de salvación adicional.
 
-**Manifestación especial:** _Luz Interior_ - Usando tu acción, puedes curar (Bonificador de competencia)d6 PV a un aliado que haya fallado una tirada de salvación en el ultimo minuto a menos de 15 pies de ti.
+**Manifestación especial:** _Luz Interior_ - Usando tu acción, puedes curar (Bonificador de competencia)d6 PV a un aliado que haya fallado una tirada de salvación en el ultimo minuto a menos de 60 pies de ti.
 
 **Supernova:** <span class="mc-obfuscated">Buen intento gil, pero vas a tener que esperar a que se vea en la mesa :P</span>
 

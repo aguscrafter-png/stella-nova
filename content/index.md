@@ -34,7 +34,7 @@ Un recorrido por los territorios, reinos, ciudades y regiones conocidas.
 
 Los acontecimientos que marcaron el mundo, desde sus orígenes hasta la actualidad.
 
-- [[Line temporal]]
+- [[Linea temporal]]
 
 ---
 
