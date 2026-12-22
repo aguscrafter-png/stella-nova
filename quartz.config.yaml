@@ -274,6 +274,11 @@ plugins:
       maxInlineDataBytes: 0
       defaultIconKey: pin-red
     order: 55
+  - source: github:Requiae/quartz-leaflet-bases-plugin
+    enabled: true
+    options:
+      enableCopyTool: false
+    order: 50
 layout:
   groups:
     toolbar:
