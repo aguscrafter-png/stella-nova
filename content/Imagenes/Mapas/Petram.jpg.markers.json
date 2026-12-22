@@ -9,19 +9,38 @@
       "name": "Capital",
       "visible": true,
       "locked": false
+    },
+    {
+      "id": "layer_nhwip6",
+      "name": "Pueblo",
+      "visible": true,
+      "locked": false
     }
   ],
   "markers": [
     {
       "type": "pin",
       "id": "marker_56p1fy",
-      "x": 0.5315586082690048,
-      "y": 0.6525414213239898,
+      "x": 0.5315586082690049,
+      "y": 0.6507658531421718,
       "layer": "layer_qczyig",
-      "link": "",
+      "link": "Ludathel",
       "iconKey": "capitol",
-      "tooltip": "",
-      "minZoom": 0.7
+      "tooltip": "Ludathel",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_o72jo2",
+      "x": 0.3598854758522727,
+      "y": 0.5597524931936552,
+      "layer": "layer_nhwip6",
+      "link": "Piedra Gris",
+      "iconKey": "house-chimney",
+      "tooltip": "Piedra Gris",
+      "scaleLikeSticker": true,
+      "tooltipAlwaysOn": true,
+      "iconColor": "#d10000"
     }
   ],
   "bases": [
@@ -46,19 +65,19 @@
     {
       "id": "draw_cqx9xu",
       "name": "Continentes",
-      "visible": true,
+      "visible": false,
       "locked": false
     },
     {
       "id": "draw_c5twz7",
       "name": "Paises/Reino/Imperio/Clan",
-      "visible": true,
+      "visible": false,
       "locked": false
     },
     {
       "id": "draw_ad9ksn",
       "name": "Test",
-      "visible": true,
+      "visible": false,
       "locked": false
     }
   ],
